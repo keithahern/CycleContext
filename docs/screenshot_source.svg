@@ -1,0 +1,82 @@
+<svg width="430" height="920" viewBox="0 0 430 920" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Map background (stylised, fictional) -->
+  <rect x="0" y="0" width="430" height="920" fill="#2B3440"/>
+  <polygon points="0,0 250,0 230,150 0,190" fill="#2F6E49"/>
+  <polygon points="0,250 150,250 120,420 0,470" fill="#2F6E49" opacity="0.85"/>
+  <rect x="330" y="0" width="100" height="430" fill="#244C63" opacity="0.7"/>
+  <g stroke="#424E5C" stroke-width="8" stroke-linecap="round">
+    <line x1="-10" y1="210" x2="440" y2="250"/>
+    <line x1="-10" y1="470" x2="440" y2="430"/>
+    <line x1="150" y1="-10" x2="120" y2="520"/>
+    <line x1="320" y1="-10" x2="350" y2="520"/>
+  </g>
+  <g stroke="#39434F" stroke-width="3" stroke-linecap="round">
+    <line x1="-10" y1="120" x2="440" y2="150"/>
+    <line x1="-10" y1="340" x2="440" y2="330"/>
+    <line x1="240" y1="-10" x2="220" y2="520"/>
+  </g>
+
+  <!-- Your location dot -->
+  <circle cx="215" cy="468" r="13" fill="#2E90FF" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Status bar -->
+  <text x="30" y="34" fill="#FFFFFF" font-size="17" font-weight="bold">9:41</text>
+  <g fill="#FFFFFF">
+    <rect x="330" y="20" width="3" height="6" rx="1"/>
+    <rect x="336" y="17" width="3" height="9" rx="1"/>
+    <rect x="342" y="14" width="3" height="12" rx="1"/>
+    <rect x="348" y="11" width="3" height="15" rx="1"/>
+    <text x="360" y="27" font-size="15" font-weight="bold">5G</text>
+    <rect x="385" y="13" width="26" height="13" rx="3" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <rect x="387" y="15" width="20" height="9" rx="1.5"/>
+    <rect x="412" y="16" width="2" height="7" rx="1"/>
+  </g>
+
+  <!-- Compass -->
+  <rect x="346" y="62" width="64" height="78" rx="16" fill="#1B2430" opacity="0.82"/>
+  <circle cx="378" cy="96" r="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <polygon points="378,76 370,98 386,98" fill="#FF3B30"/>
+  <polygon points="378,116 370,98 386,98" fill="#9AA7B5"/>
+  <text x="378" y="134" fill="#9AA7B5" font-size="11" text-anchor="middle">12°</text>
+
+  <!-- Info panel -->
+  <rect x="12" y="486" width="406" height="404" rx="26" fill="#1B2430" opacity="0.88"/>
+  <rect x="12" y="486" width="406" height="404" rx="26" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="196" y="500" width="38" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.45"/>
+
+  <text x="215" y="532" fill="#9AA7B5" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="3">YOU ARE IN</text>
+  <text x="215" y="572" fill="#F2F5F9" font-size="34" font-weight="bold" text-anchor="middle">Old Quarter</text>
+  <text x="215" y="600" fill="#45C8FF" font-size="20" font-weight="bold" text-anchor="middle">Market Street</text>
+
+  <!-- Ahead -->
+  <rect x="28" y="618" width="374" height="64" rx="14" fill="#FFFFFF" fill-opacity="0.07"/>
+  <text x="215" y="638" fill="#9AA7B5" font-size="11" font-weight="bold" text-anchor="middle">↑ AHEAD</text>
+  <text x="215" y="659" fill="#F2F5F9" font-size="18" font-weight="bold" text-anchor="middle">Harbourside</text>
+  <text x="215" y="674" fill="#B9C2CC" font-size="11" text-anchor="middle">Northport</text>
+
+  <!-- Left -->
+  <rect x="28" y="690" width="183" height="84" rx="14" fill="#FFFFFF" fill-opacity="0.07"/>
+  <text x="119" y="710" fill="#9AA7B5" font-size="11" font-weight="bold" text-anchor="middle">← LEFT</text>
+  <text x="119" y="731" fill="#F2F5F9" font-size="18" font-weight="bold" text-anchor="middle">Riverside</text>
+  <text x="119" y="746" fill="#B9C2CC" font-size="11" text-anchor="middle">Northport</text>
+  <g>
+    <path d="M111,759 C108,759 106,761 106,764 C106,767 111,772 111,772 C111,772 116,767 116,764 C116,761 114,759 111,759 Z" fill="#45C8FF"/>
+    <circle cx="111" cy="764" r="2" fill="#1B2430"/>
+    <text x="120" y="767" fill="#45C8FF" font-size="11" font-style="italic" text-anchor="start">Mill Park</text>
+  </g>
+
+  <!-- Right -->
+  <rect x="219" y="690" width="183" height="84" rx="14" fill="#FFFFFF" fill-opacity="0.07"/>
+  <text x="310" y="710" fill="#9AA7B5" font-size="11" font-weight="bold" text-anchor="middle">→ RIGHT</text>
+  <text x="310" y="731" fill="#F2F5F9" font-size="18" font-weight="bold" text-anchor="middle">Kingsgate</text>
+  <text x="310" y="746" fill="#B9C2CC" font-size="11" text-anchor="middle">Northport</text>
+
+  <!-- Behind -->
+  <rect x="28" y="782" width="374" height="64" rx="14" fill="#FFFFFF" fill-opacity="0.07"/>
+  <text x="215" y="802" fill="#9AA7B5" font-size="11" font-weight="bold" text-anchor="middle">↓ BEHIND</text>
+  <text x="215" y="823" fill="#F2F5F9" font-size="18" font-weight="bold" text-anchor="middle">Millfield</text>
+  <text x="215" y="838" fill="#B9C2CC" font-size="11" text-anchor="middle">Northport</text>
+
+  <!-- Map attribution -->
+  <text x="16" y="908" fill="#FFFFFF" font-size="12" opacity="0.8">Maps</text>
+</svg>
