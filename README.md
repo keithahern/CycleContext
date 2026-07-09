@@ -1,4 +1,4 @@
-# CycleContext
+# Bearings
 
 A deliberately minimal, glanceable iOS app for cycling around cities where suburb
 boundaries and street signs are unreliable — built for Irish cities in particular.
@@ -9,7 +9,7 @@ No speed, no distance, no turn-by-turn routing — just spatial context, so you
 gradually learn the city as you ride.
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="CycleContext showing the current suburb and the next areas ahead, behind, left and right" width="300">
+  <img src="docs/screenshot.png" alt="Bearings showing the current suburb and the next areas ahead, behind, left and right" width="300">
 </p>
 
 <sub>Mockup with fictional place names.</sub>
@@ -46,7 +46,7 @@ no third-party service**.
 
 ## Privacy
 
-CycleContext does not collect, store, or transmit any data. Your location is used
+Bearings does not collect, store, or transmit any data. Your location is used
 only on-device to look up nearby place names and is never sent anywhere by the
 app. Location permission is requested as **"While Using the App."**
 
@@ -54,11 +54,11 @@ app. Location permission is requested as **"While Using the App."**
 
 Requires a Mac with **Xcode 16+** and an iPhone running **iOS 17+**.
 
-1. Open `CycleContext.xcodeproj`.
-2. Select the **CycleContext** target → **Signing & Capabilities** and choose
+1. Open `Bearings.xcodeproj`.
+2. Select the **Bearings** target → **Signing & Capabilities** and choose
    your own **Team** (the committed project intentionally ships with no team set).
 3. If needed, change the **Bundle Identifier** to something unique to you, e.g.
-   `com.yourname.CycleContext`.
+   `com.yourname.Bearings`.
 4. Pick your iPhone as the run destination and press **Run** (⌘R). On the phone,
    trust your developer certificate under
    **Settings ▸ General ▸ VPN & Device Management**, then allow location access.
@@ -90,10 +90,10 @@ intermediate district.
 ## Project layout
 
 ```
-CycleContext/
-  CycleContext.xcodeproj
-  CycleContext/
-    CycleContextApp.swift     App entry point
+Bearings/
+  Bearings.xcodeproj
+  Bearings/
+    BearingsApp.swift         App entry point
     ContentView.swift         Map + glanceable overlays, compass, direction rose, debug panel
     LocationManager.swift     CoreLocation: position, heading, course
     GeocodeService.swift      Reverse geocoding of you + the 4 neighbours (throttled)

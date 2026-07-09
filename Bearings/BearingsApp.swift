@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct CycleContextApp: App {
+struct BearingsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

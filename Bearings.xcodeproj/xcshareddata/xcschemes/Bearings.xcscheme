@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "2650"
+   LastUpgradeVersion = "2660"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A1B2C3D40000000000000006"
-               BuildableName = "CycleContext"
-               BlueprintName = "CycleContext"
-               ReferencedContainer = "container:CycleContext.xcodeproj">
+               BuildableName = "Bearings"
+               BlueprintName = "Bearings"
+               ReferencedContainer = "container:Bearings.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -43,7 +43,8 @@
       queueDebuggingEnableBacktraceRecording = "Yes">
       <PathRunnable
          runnableDebuggingMode = "0"
-         FilePath = "/Users/keith/Library/Developer/Xcode/DerivedData/CycleContext-gxjaciyaeqbplmbxplldezljfnje/Build/Products/Debug-iphoneos/CycleContext.app">
+         BundleIdentifier = "ie.keithahern.Bearings"
+         FilePath = "/Users/keith/Library/Developer/Xcode/DerivedData/Bearings-gxjaciyaeqbplmbxplldezljfnje/Build/Products/Debug-iphoneos/Bearings.app">
       </PathRunnable>
    </LaunchAction>
    <ProfileAction
@@ -56,9 +57,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1B2C3D40000000000000006"
-            BuildableName = "CycleContext"
-            BlueprintName = "CycleContext"
-            ReferencedContainer = "container:CycleContext.xcodeproj">
+            BuildableName = "Bearings"
+            BlueprintName = "Bearings"
+            ReferencedContainer = "container:Bearings.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>
