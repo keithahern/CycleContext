@@ -149,7 +149,7 @@ final class GeocodeService: ObservableObject {
     }
 
     /// Formats every relevant field of a placemark so it can be inspected on-device.
-    private static func dump(_ p: CLPlacemark) -> String {
+    private nonisolated static func dump(_ p: CLPlacemark) -> String {
         func show(_ label: String, _ value: String?) -> String {
             "\(label): \(value?.isEmpty == false ? value! : "—")"
         }
