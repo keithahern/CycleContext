@@ -27,3 +27,9 @@ Carthage/Build/
 
 # Misc
 *.log
+
+# Local project handover and release material
+AGENTS.md
+CLAUDE.md
+HANDOVER.md
+appstore/
