@@ -16,7 +16,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A1B2C3D40000000000000006"
-               BuildableName = "Bearings.app"
+               BuildableName = "Bearings"
                BlueprintName = "Bearings"
                ReferencedContainer = "container:Bearings.xcodeproj">
             </BuildableReference>
@@ -46,7 +46,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1B2C3D40000000000000006"
-            BuildableName = "Bearings.app"
+            BuildableName = "Bearings"
             BlueprintName = "Bearings"
             ReferencedContainer = "container:Bearings.xcodeproj">
          </BuildableReference>
@@ -62,7 +62,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1B2C3D40000000000000006"
-            BuildableName = "Bearings.app"
+            BuildableName = "Bearings"
             BlueprintName = "Bearings"
             ReferencedContainer = "container:Bearings.xcodeproj">
          </BuildableReference>
