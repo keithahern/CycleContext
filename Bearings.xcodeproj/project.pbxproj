@@ -8,6 +8,7 @@
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A1B2C3D40000000000000002 /* Bearings */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Bearings; sourceTree = "<group>"; };
+		A1B2C3D40000000000000020 /* BearingsWatch */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = BearingsWatch; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -18,13 +19,58 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A1B2C3D40000000000000023 /* Watch Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000033 /* Watch Extension Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A1B2C3D40000000000000024 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A1B2C3D40000000000000025 /* BearingsWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000034 /* Embed Watch Extension */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/PlugIns";
+			dstSubfolderSpec = 13;
+			files = (
+				A1B2C3D40000000000000035 /* BearingsWatchExtension.appex in Embed Watch Extension */,
+			);
+			name = "Embed Watch Extension";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXBuildFile section */
+		A1B2C3D40000000000000025 /* BearingsWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000022 /* BearingsWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A1B2C3D40000000000000035 /* BearingsWatchExtension.appex in Embed Watch Extension */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000032 /* BearingsWatchExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
 
 /* Begin PBXGroup section */
 		A1B2C3D40000000000000001 = {
 			isa = PBXGroup;
 			children = (
 				A1B2C3D40000000000000002 /* Bearings */,
+				A1B2C3D40000000000000020 /* BearingsWatch */,
 				A1B2C3D40000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -32,10 +78,13 @@
 		A1B2C3D40000000000000005 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				A1B2C3D40000000000000022 /* BearingsWatch.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
+		A1B2C3D40000000000000022 /* BearingsWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BearingsWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D40000000000000032 /* BearingsWatchExtension.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = BearingsWatchExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -46,10 +95,12 @@
 				A1B2C3D40000000000000007 /* Sources */,
 				A1B2C3D40000000000000003 /* Frameworks */,
 				A1B2C3D40000000000000008 /* Resources */,
+				A1B2C3D40000000000000024 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A1B2C3D40000000000000026 /* Bear­ingsWatch */,
 			);
 			fileSystemSynchronizedGroups = (
 				A1B2C3D40000000000000002 /* Bearings */,
@@ -58,7 +109,91 @@
 			productName = Bearings;
 			productType = "com.apple.product-type.application";
 		};
+		A1B2C3D40000000000000021 /* BearingsWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D40000000000000011 /* Build configuration list for PBXNativeTarget "BearingsWatch" */;
+			buildPhases = (
+				A1B2C3D40000000000000027 /* Watch Sources */,
+				A1B2C3D40000000000000023 /* Watch Frameworks */,
+				A1B2C3D40000000000000028 /* Watch Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C3D40000000000000020 /* BearingsWatch */,
+			);
+			name = BearingsWatch;
+			productName = BearingsWatch;
+			productReference = A1B2C3D40000000000000022 /* BearingsWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B2C3D40000000000000031 /* BearingsWatchExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D40000000000000016 /* Build configuration list for PBXNativeTarget "BearingsWatchExtension" */;
+			buildPhases = (
+				A1B2C3D40000000000000037 /* Watch Extension Sources */,
+				A1B2C3D40000000000000033 /* Watch Extension Frameworks */,
+				A1B2C3D40000000000000038 /* Watch Extension Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C3D40000000000000020 /* BearingsWatch */,
+			);
+			name = BearingsWatchExtension;
+			productName = BearingsWatchExtension;
+			productReference = A1B2C3D40000000000000032 /* BearingsWatchExtension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
 /* End PBXNativeTarget section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D40000000000000028 /* Watch Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000038 /* Watch Extension Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D40000000000000027 /* Watch Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000037 /* Watch Extension Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1B2C3D40000000000000026 /* BearingsWatch */ = {isa = PBXTargetDependency; target = A1B2C3D40000000000000021 /* BearingsWatch */; targetProxy = A1B2C3D40000000000000029 /* Target proxy */; };
+		A1B2C3D40000000000000036 /* BearingsWatchExtension */ = {isa = PBXTargetDependency; target = A1B2C3D40000000000000031 /* BearingsWatchExtension */; targetProxy = A1B2C3D40000000000000039 /* Extension target proxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		A1B2C3D40000000000000029 /* Target proxy */ = {isa = PBXContainerItemProxy; containerPortal = A1B2C3D40000000000000000 /* Project object */; proxyType = 1; remoteGlobalIDString = A1B2C3D40000000000000021; remoteInfo = BearingsWatch; };
+		A1B2C3D40000000000000039 /* Extension target proxy */ = {isa = PBXContainerItemProxy; containerPortal = A1B2C3D40000000000000000 /* Project object */; proxyType = 1; remoteGlobalIDString = A1B2C3D40000000000000031; remoteInfo = BearingsWatchExtension; };
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXProject section */
 		A1B2C3D40000000000000000 /* Project object */ = {
@@ -69,6 +204,12 @@
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					A1B2C3D40000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A1B2C3D40000000000000021 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A1B2C3D40000000000000031 = {
 						CreatedOnToolsVersion = 16.0;
 					};
 				};
@@ -87,6 +228,7 @@
 			projectRoot = "";
 			targets = (
 				A1B2C3D40000000000000006 /* Bearings */,
+				A1B2C3D40000000000000021 /* BearingsWatch */,
 			);
 		};
 /* End PBXProject section */
@@ -301,6 +443,106 @@
 			};
 			name = Release;
 		};
+		A1B2C3D40000000000000012 /* Watch Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y3XV736S3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BearingsWatchInfo.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Bearings uses your location to show the area and street you are on.";
+				INFOPLIST_KEY_CFBundleDisplayName = Bearings;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ie.keithahern.Bearings;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchKitApp = YES;
+				INFOPLIST_KEY_WKWatchOnly = NO;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ie.keithahern.Bearings.watchkitapp;
+				PRODUCT_NAME = Bearings;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D40000000000000013 /* Watch Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y3XV736S3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BearingsWatchInfo.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Bearings uses your location to show the area and street you are on.";
+				INFOPLIST_KEY_CFBundleDisplayName = Bearings;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ie.keithahern.Bearings;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKWatchKitApp = YES;
+				INFOPLIST_KEY_WKWatchOnly = NO;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ie.keithahern.Bearings.watchkitapp;
+				PRODUCT_NAME = Bearings;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		A1B2C3D40000000000000014 /* Watch Extension Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y3XV736S3A;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.watchkit";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ie.keithahern.Bearings;
+				INFOPLIST_KEY_WKWatchKitExtension = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ie.keithahern.Bearings.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D40000000000000015 /* Watch Extension Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y3XV736S3A;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.watchkit";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = ie.keithahern.Bearings;
+				INFOPLIST_KEY_WKWatchKitExtension = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ie.keithahern.Bearings.watchkitapp.watchkitextension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -318,6 +560,24 @@
 			buildConfigurations = (
 				A1B2C3D4000000000000000D /* Debug */,
 				A1B2C3D4000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D40000000000000011 /* Build configuration list for PBXNativeTarget "BearingsWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D40000000000000012 /* Watch Debug */,
+				A1B2C3D40000000000000013 /* Watch Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D40000000000000016 /* Build configuration list for PBXNativeTarget "BearingsWatchExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D40000000000000014 /* Watch Extension Debug */,
+				A1B2C3D40000000000000015 /* Watch Extension Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
